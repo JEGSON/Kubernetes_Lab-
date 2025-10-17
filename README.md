@@ -40,7 +40,6 @@ Update `/etc/hosts` with the tunnel IP from `kubectl -n ingress-nginx get svc in
 | `dashboard-ingress.yaml` | TLS-enabled ingress for the Kubernetes Dashboard |
 | `dashboard.crt` / `dashboard.key` | Generate locally for TLS (gitignored) |
 
-## Tech Story For Recruiters
 
 - **Infrastructure as Code:** plain YAML manifests model a multi-service stack with persistence, secrets management, and observability.
 - **Platform Operations:** demonstrates troubleshooting of ingress routing, TLS validation, and pod-level health using `kubectl` and ad-hoc curl pods.
